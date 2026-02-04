@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="page-name">
+        <svg height="100" width="100" xmlns="http://www.w3.org/2000/svg">
+            <circle class="circle" r="20" cx="50" cy="50"/>
+        </svg>
+        <h2>À propos de <b>Robotique CRC</b></h2>
+    </div>
+    <div class="team-page-content wrapper page">
+
+        <div class="crc-page-content">
+            <!-- info crc robotique -->
+            <section>
+                <h2>Qu'est-ce que Robotique CRC</h2>
+                <p>La Robotique CRC est un organisme à but non lucratif fondé en 2001 par des enseignants et de jeunes professionnels passionnés. 
+                    Sa mission est d'encourager l'interdisciplinarité à travers la robotique, en créant un pont entre les domaines STIM (science, technologie, ingénierie et mathématiques) et les arts, les langues et la communication.
+                </p>    
+            </section>
+            <!-- info compétition -->
+            <section>
+                <h2>Qu'en est-il de la compétition</h2>
+                <p>La compétition de robotique CRC est un défi multidisciplinaire qui s'étend sur environ quatre mois. Durant cette période, les différentes écoles qui y participent doivent :</p>
+                <ul>
+                    <li>Créer une vidéo</li>
+                    <li>Monter un kiosque</li>
+                    <li>Faire un tutoriel</li>
+                    <li>Construire un robot</li>
+                </ul>
+                <p>L'aventure se termine par une finale de trois jours. Les différentes écoles se rassemblent pour affronter leur robot, présenter leur kiosque et participer à une compétition de programmation.</p>
+            </section>
+            <!-- LE JEU -->
+            <div class="title-separator">
+                <h1>LE JEU</h1>
+            </div>
+            <!-- but du jeu -->
+            <section>
+                <h2>But du jeu</h2>
+                <p>Le but du jeu est d’amasser le plus de points possible en accomplissant différentes tâches avec le robot sur le terrain de jeu. Chaque tâche réussie rapporte un certain nombre de points, et l’équipe avec le plus de points à la fin du match remporte la victoire.</p>
+            </section>
+            <!-- Le terrain-->
+            <section>
+                <h2>Le terrain de jeu</h2>
+                <p>Le terrain de jeu est un rectangle de 8 cases par 5. Il comporte 6 stations de réparation et 3 moteurs par équipe (pour un total de 6). Une zone de pièces supplémentaires pour chaque équipe se trouve également à une des extrémités du terrain.</p>
+                <div class="img-list">
+                    <div class="img-item">
+                        <img src="src/images/crc/terrainAngleView.png" alt="">
+                    </div>
+                    <div class="img-item">
+                        <img src="src/images/crc/terrainTopView.png" alt="">
+
+                </div>
+            </section>
+            <!-- Pièces de jeu -->
+            <section class="section-pieces">
+                <h2>Les pièces de jeu</h2>
+                <p>Dans le jeu, il existe trois types de pièces:</p>
+                <div class="img-list">
+                    <div class="img-item">
+                        <img src="src/images/crc/pieces/blue_medium.png" alt="piece1">
+                        <p>Ventilateur</p>
+                    </div>
+                    <div class="img-item">
+                        <img src="src/images/crc/pieces/blue_big.png" alt="piece1">
+                        <p>Coeur</p>
+                    </div>
+                     <div class="img-item">
+                        <img src="src/images/crc/pieces/blue_small.png" alt="piece1">
+                        <p>Turbine</p>
+                    </div>
+                </div>
+                <p>Il existe également trois couleurs de pièces:</p>
+                <ul>
+                    <li><b>Pièces Bleues</b> et <b>Jaunes</b> : Pièces d'équipe pour marquer des points.</li>
+                    <li><b>Pièces Rouges</b> : Pièces neutres à utiliser avec les stations de réparation.</li>
+                </ul>
+            </section>
+            <!-- Stations -->
+             <section>
+                <h2>Les stations</h2>
+                <p>Le terrain comporte deux types de stations : les moteurs et les stations de réparation. Chaque station peut accueillir jusqu'à trois pièces, correspondant aux trois types disponibles dans le jeu.</p>
+                <div class="subsection">
+                    <h3>Les moteurs</h3>
+                    <p>Les moteurs rapportent des points selon le nombre de pièces de la couleur de l’équipe qui y sont placées :</p>
+                    <ul>
+                        <li>1 pièce : 50 points</li>
+                        <li>2 pièces : 100 points</li>
+                        <li>3 pièces : 250 points</li>
+                    </ul>
+
+                </div>
+                <div class="subsection">
+                    <h3>Les stations de réparation</h3>
+                    <p>Elles permettent d’échanger une pièce neutre (rouge) contre une pièce de la couleur de l’équipe. Cela aide à obtenir plus de pièces à placer dans les moteurs ou dans la zone de pièces supplémentaires.</p>
+                </div>
+            </section>
+            <!-- zone de pièces supplémentaires -->
+             <section>
+                <h2>Les zones de pièces supplémentaires</h2>
+                    <p>Chaque pièce placée dans cette zone rapporte 40 points supplémentaires.</p>
+             </section>
+            <!-- les bonus -->
+            <section>
+                <h2>Les bonus</h2>
+                <p>Un aspect qui est très important dans le jeu est la présence de 2 bonus. Ces bonus se rapportent tous les deux à la zone de pièce supplémentaire :</p>
+                <ul>
+                    <li>Bonus de hauteur : L’équipe qui a la <u>tour de pièce la plus haute</u> se voit attribuer un bonus de <b>+60%</b>.</li>
+                    <li>Bonus de quantité : L’équipe qui a le <u>plus de pièces</u> dans la zone supplémentaireobtient un bonus de <b>+40%</b>.</li>
+                </ul>
+                
+            </section>
+        </div>
+
+        
+    </div>
+
+
+
+</body>
+<script src="equipe.js"></script>
+
+</html>

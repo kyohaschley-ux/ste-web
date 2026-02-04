@@ -1,0 +1,509 @@
+/** ======================
+            GENERAL
+    ======================**/
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #212121; 
+    min-height: 100vh;
+}
+section {
+    margin-top: 50px;
+}
+.page {
+    background-color: #212121;
+  /*padding: 0px 15%;*/
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 255, 255);
+}
+/* ==== NAV BAR ==== */
+
+nav {
+    height: 130px;
+    background-color: rgba(29, 29, 29, 0.602);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 15%;
+    color: white;
+    top: 0;
+
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+.nav-logo {
+    width: 50px;
+    height: 50px;
+    background-color: rgb(0, 0, 0);
+}
+.nav-line {
+    width: 50%;
+    height: 30px;
+    background-image: linear-gradient(to right, rgb(255, 197, 52), rgb(255, 183, 2));
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 10px;
+}
+.nav-circle {
+    width: 30px;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 100px;
+    border: solid #1E1E1E;
+    border-width: 3px;
+}
+
+.nav-circle:hover {
+    background-color: gray;
+}
+
+/* ==== PAGE NAME ==== */
+
+.page-name{
+    background-color: rgba(0, 0, 0, 0.541);
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Sticky Magic */
+    /*position: -webkit-sticky; /* Support for Safari */
+    /* position: sticky;
+    top: 0; */
+    /* z-index: 1000; /* Ensure it stays above the metro map */
+
+    /* -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px); */
+}
+
+.page-name h2{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    font-size: 2em;
+}
+
+
+/** ====================== 
+         PAGE EQUIPE 
+    ====================**/
+/* ==== GLOBAL ==== */
+.teamp-page-content{
+  background-color: #212121;
+  /*padding: 0px 15%;*/
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    
+}
+.wrapper{
+    padding: 0px 15%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ==== options ==== */
+
+.options{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.options button{
+    background-color: #313131;
+    stroke-width: 0;
+    border: 0;
+    border-radius: 0px 0px 10px 10px;
+    width: 100%;
+    height: 124px;
+    color: white;
+    box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.4);
+}
+
+.options button:hover{
+    background-color: #272727;
+    cursor: pointer;
+}
+
+.options button.active{
+    background-color: #1E1E1E;
+    pointer-events: none;
+}
+
+.circle{
+    fill: rgb(255, 191, 0);
+}
+
+/* ==== METRO MAP SECTION ==== */
+.page h3{
+    color: white;
+    font-size: 2em;
+}
+.metro-map {
+background-color: rgb(17, 17, 17);
+    border-radius: 50px;
+    display: flex;
+    padding: 30px;
+    width: 100%; 
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+#metro-svg { 
+    width: 100%;
+    height: 100%;
+    max-width: 800px;
+}
+
+/* METRO-ELEMENTS */
+/* line path   */
+.line-path {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: dash 2s linear forwards;
+  animation-timing-function: cubic-bezier(0.42, 0, 0.58, 1);
+}
+
+@keyframes dash {
+  to { stroke-dashoffset: 0; }
+}
+/* dots */
+.metro-dot {
+fill: white;
+  opacity: 1;
+  transition: opacity 0.2s;
+
+  transform-box: fill-box; 
+  transform-origin: center;
+
+  transform: scale(1);
+  animation: appear 0.5s ease-out;
+  animation-fill-mode: backwards;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0);
+    transform: translate(10px,20px);
+  }
+}
+
+.metro-dot-hitbox{
+    opacity: 0;
+    transform-box: fill-box; 
+    transform-origin: center;
+}
+.metro-dot-hitbox:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+/* join */
+@keyframes appear {
+    from {
+        transform: translate(0, 10px);
+        opacity: 0;
+    }
+    to {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+}
+
+.metro-join {
+    animation: appear 0.5s ease-out 1s backwards;
+}
+
+@keyframes appear {
+    from {
+        transform: translate(0, 10px);
+        opacity: 0;
+    }
+    to {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+}
+.metro-master {
+    animation: appear 0.5s ease-out 3s backwards;
+}
+
+
+/* Card info */
+.team-card {
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  background-color: black;
+  color:white;
+}
+/* card info styles */
+#card-info {
+    position: fixed;
+    display: none;
+    z-index: 100;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    
+    color: #ffffff; 
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    max-width: 400px;
+}
+
+#card-info img{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+#card-info h2 {
+    margin: 12px 0 4px 0;
+    font-size: 1.6rem;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+#card-info h1 {
+    margin: 0 0 12px 0;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #3498db;
+    font-weight: 600;
+}
+
+#card-info h3 {
+    margin: 0 0 15px 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #b2bec3;
+    font-weight: 400;
+}
+#card-info p span {
+    display: inline-block;
+    background: rgba(52, 152, 219, 0.2);
+    color: #3498db;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-right: 6px;
+    margin-top: 6px;
+    border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+#card-info.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* card line */
+
+#connector-line {
+    transition: stroke-dashoffset 0.4s ease-out;
+}
+
+#connector-line.active {
+    stroke-dashoffset: 0;
+}
+
+
+.dot-label {
+    fill: white;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    pointer-events: none;
+    text-shadow: 0px 0px 4px rgba(0, 0, 0, 0.8);
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.metro-dot-hitbox:hover + .dot-label, 
+.metro-dot-hitbox:hover ~ .dot-label {
+    opacity: 1;
+}
+
+/* === LIST PAGE SECTION === */
+
+/* #list-page {
+
+} */
+
+
+.card-list {
+    display: flex;
+    /* background: #020202; */
+    background-image: linear-gradient(to right, rgb(0,0,0), rgb(23, 23, 23));
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+    align-items: center;
+    gap: 20px;
+    transition: background-image 2s;
+    transition-timing-function: ease-in-out;
+}
+
+.card-list img {
+    width: 150px;;
+    height: 150px;
+    border-radius: 100px;
+}
+.card-list h1, h2 {
+    margin: 0;
+}
+
+.card-list h1{
+    color: #3498db;
+}
+
+.card-list .right-part div {
+    margin-top: 20px;
+}
+
+.card-list span {
+    display: inline-block;
+    background: rgba(52, 152, 219, 0.2); /* Transparent blue tint */
+    color: #3498db;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-right: 6px;
+    border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.card-list .right-part {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-list:hover {
+    background-image: linear-gradient(to right, rgb(24, 24, 24), rgb(16, 16, 16));;
+    cursor: pointer;
+}
+
+/** ====================== 
+         PAGE EQUIPE 
+    ====================**/
+
+/* .crc-page-content section{
+    padding: 0 15%;
+} */
+ .crc-page-content h2 {
+    text-transform: uppercase;
+    font-weight: 1000;
+ }
+.crc-page-content h3 {
+    text-transform: uppercase;
+    font-weight: 100;
+    font-size: 1.3em;
+    color: rgb(219, 219, 219);
+ }
+ .crc-page-content p {
+    font-size: 1.2em;
+    line-height: 1.6em;
+    color: rgb(231, 230, 230);
+ }
+ .crc-page-content ul {
+    font-size: 1.2em;
+    line-height: 1.6em;
+    color: rgb(231, 230, 230);
+ }
+
+.title-separator {
+  border: 4px solid transparent; /* Set a transparent border to reserve space */
+  border-width: 1px 0 1px 0;
+  border-image: linear-gradient(to right, transparent, rgb(255, 255, 255),transparent); /* Apply the gradient */
+  border-image-slice: 1;
+  margin-top: 50px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.img-list {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-list img{
+    width: 100%;
+    max-width: 600px;
+    border-radius: 20px;
+    padding: 10px
+}
+.img-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(48, 48, 48);
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+.section-pieces img{
+    height: 150px;
+    width: auto;
+}
+
+
+
+
+
+/** ======================
+           RESPONSIVE
+    ======================**/
+@media screen and (max-width: 768px) {
+    /* .card-list {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    } */
+    .wrapper{
+        padding: 0px 5%;
+    }
+    .img-list {
+        flex-direction: column;
+    }
+    .section-pieces img{
+        height: 100px;
+        width: auto;
+    }
+
+}

@@ -9,6 +9,7 @@ body {
     color: #fff;
 
     background-image: url("images/mur metro.webp");
+    background-color: #000;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -140,6 +141,8 @@ img {
   max-width: 1200px;
   margin: auto;
   background-color:rgba(0, 0, 0, 0.305);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
 }
 
 .valeur-bloc {
@@ -298,6 +301,10 @@ header.sticky-header {
     align-items: center;
     gap: 24px;
     width: fit-content;   /* 🔥 largeur minimale */
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2%;
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
 }
 
 
